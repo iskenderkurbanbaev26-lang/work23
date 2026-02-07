@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+h1{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.time-row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 50px;
+    margin-top: 50px;
+}
+
+.time-item{
+    text-align: center;
+}
+.time-item h2{
+    font-size: 36px;
+}
+
+.time-item span{
+    font-size: 22px;
+}
+
+#title {
+    display: flex;
+    align-items: center;
+    font-size: 60px;
+    justify-content: center;
+    gap: 15px;
+}
+
+#img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+}
